@@ -1,0 +1,6 @@
+{
+  "php.validate.executablePath": "C:\\php84\\php.exe",
+  "terminal.integrated.env.windows": {
+    "Path": "C:\\php84;${env:Path}"
+  }
+}
